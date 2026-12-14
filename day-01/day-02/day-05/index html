@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-05-Time Table Challenge</title>
+  </head>
+  <body><h1>Weekly Class Time Table</h1>
+
+<table border="1">
+  <caption>My Weekly Class Timetable</caption>
+
+  <thead>
+    <tr>
+      <th scope="col">Time</th>
+      <th scope="col">Mon</th>
+      <th scope="col">Tue</th>
+      <th scope="col">Wed</th>
+      <th scope="col">Thu</th>
+      <th scope="col">Fri</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <th scope="row">08:00 - 09:00</th>
+      <td>HTML Basics</td>
+      <td rowspan="2">Double Period: Lab Practice</td>
+      <td>File Paths &amp; Links</td>
+      <td>Media &amp; Embeds</td>
+      <td>Weekly Review</td>
+    </tr>
+
+    <tr>
+      <th scope="row">09:00 - 10:00</th>
+      <td>Lists &amp; Text</td>
+      <!-- Tuesday is merged with rowspan="2" above -->
+      <td>Semantic HTML</td>
+      <td>HTML Tables</td>
+      <td>Practice &amp; Q&amp;A</td>
+    </tr>
+
+    <tr>
+      <th scope="row">10:00 - 10:30</th>
+      <td colspan="5">Break</td>
+    </tr>
+
+    <tr>
+      <th scope="row">10:30 - 11:30</th>
+      <td>CSS Intro</td>
+      <td>Selectors</td>
+      <td>Box Model</td>
+      <td>Flexbox</td>
+      <td>Wrap-Up</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="6">Frontend Development Challenge</td>
+    </tr>
+  </tfoot>
+</table>
+
+  </body>
+</html>
